@@ -101,7 +101,7 @@ Includes methods:
 A HEX color: is a string representing a hexadecimal color code with optional alpha channel.
 ```python
 hexa(
-    color: str|int
+    color: str | int
 )
 ```
 Supports formats: RGB, RGBA, RRGGBB, RRGGBBAA (*with or without prefix*)<br>
