@@ -24,7 +24,7 @@ This imports the full library under the alias `xx`, so it's classes, types and f
 import XulbuX as xx
 ```
 So you don't have to write `xx` in front of the library's types, you can import them directly (*e.g.* `rgba(255,0,0,.5)`):
-```pytho
+```python
 from XulbuX import rgba, hsla, hexa
 ```
 
