@@ -60,7 +60,7 @@ Includes methods:
  - `with_alpha(alpha)` to create a new color with different alpha
  - `complementary()` to get the complementary color
 
-### hsla()
+### `hsla()`
 A HSL/HSLA color: is a tuple of 3 integers, representing hue (`0`-`360`), saturation (`0`-`100`), and lightness (`0`-`100`).<br>
 It also includes an optional 4th param, which is a float, that represents the alpha channel (`0.0`-`1.0`).\n
 ```python
@@ -85,7 +85,7 @@ Includes methods:
  - `with_alpha(alpha)` to create a new color with different alpha
  - `complementary()` to get the complementary color
 
-### hexa()
+### `hexa()`
 A HEX color: is a string representing a hexadecimal color code with optional alpha channel.
 ```python
 hexa(color:str|int)
