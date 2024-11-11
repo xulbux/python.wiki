@@ -92,7 +92,7 @@ A HEX color: is a string representing a hexadecimal color code with optional alp
 ```python
 hexa(color:str|int)
 ```
-Supports formats: RGB, RGBA, RRGGBB, RRGGBBAA (with or without prefix)<br>
+Supports formats: RGB, RGBA, RRGGBB, RRGGBBAA (*with or without prefix*)<br>
 Includes methods:
  - `to_rgba()` to convert to RGB color
  - `to_hsla()` to convert to HSL color
