@@ -34,8 +34,11 @@ from XulbuX import rgba, hsla, hexa
 # Modules
 
 ## Custom Types
-### <code>rgba(r:*int*, g:*int*, b:*int*, a:*float* = None)</code>
-This custom type can be used to initialize an RGBA color with an optional alpha channel.<br>
+### rgba()
+This custom type can be used to initialize an RGBA color with an optional alpha channel:
+```python
+rgba(r:int, g:int, b:int, a:float = None)
+```
 The type includes the following methods (*most support chaining*):
 ...
 
