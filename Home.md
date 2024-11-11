@@ -6,7 +6,7 @@
 For the libraries latest changes, see the [change log](https://github.com/XulbuX-dev/Python/blob/main/Libraries/XulbuX/CHANGELOG.md).
 
 
-## Installation
+# Installation
 
 Open a console and run the command.
 ```css
@@ -19,7 +19,7 @@ pip install --upgrade XulbuX
 ```
 
 
-## Usage
+# Usage
 
 This imports the full library under the alias `xx`, so it's classes, types and functions are accessible with `xx.Class.class_func()`, `xx.type()` and `xx.function()`:
 ```python
@@ -31,10 +31,10 @@ from XulbuX import rgba, hsla, hexa
 ```
 
 
-## Modules
+# Modules
 
-### Custom Types
-#### <code>rgba(r:*int*, g:*int*, b:*int*, a:*float* = None)</code>
+## Custom Types
+### <code>rgba(r:*int*, g:*int*, b:*int*, a:*float* = None)</code>
 This custom type can be used to initialize an RGBA color with an optional alpha channel.<br>
 The type includes the following methods (*most support chaining*):
 ...
