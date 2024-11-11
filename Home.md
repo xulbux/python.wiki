@@ -39,7 +39,11 @@ from XulbuX import rgba, hsla, hexa
 An RGB/RGBA color: is a tuple of 3 integers, representing the red (`0`-`255`), green (`0`-`255`), and blue (`0`-`255`).<br>
 It also includes an optional 4th param, which is a float, that represents the alpha channel (`0.0`-`1.0`):
 ```python
-rgba(r:int, g:int, b:int, a:float = None)
+rgba(r: int,
+     g: int,
+     b: int,
+     a: float = None
+     )
 ```
 Includes methods:
  - `to_hsla()` to convert to HSL color
@@ -65,7 +69,11 @@ Includes methods:
 A HSL/HSLA color: is a tuple of 3 integers, representing hue (`0`-`360`), saturation (`0`-`100`), and lightness (`0`-`100`).<br>
 It also includes an optional 4th param, which is a float, that represents the alpha channel (`0.0`-`1.0`).\n
 ```python
-hsla(h:int, s:int, l:int, a:float = None)
+hsla(h: int,
+     s: int,
+     l: int,
+     a: float = None
+     )
 ```
 Includes methods:
  - `to_rgba()` to convert to RGB color
@@ -90,7 +98,7 @@ Includes methods:
 ### `hexa()`
 A HEX color: is a string representing a hexadecimal color code with optional alpha channel.
 ```python
-hexa(color:str|int)
+hexa(color: str|int)
 ```
 Supports formats: RGB, RGBA, RRGGBB, RRGGBBAA (*with or without prefix*)<br>
 Includes methods:
