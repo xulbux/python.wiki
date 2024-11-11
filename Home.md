@@ -39,8 +39,8 @@ This custom type can be used to initialize an RGBA color with an optional alpha 
 ```python
 rgba(r:int, g:int, b:int, a:float = None)
 ```
-The type includes the following methods (*most support chaining*):
-...
+The `rgba()` type includes the following methods (*most support chaining*):
+* ...
 
 
 <br><br>
