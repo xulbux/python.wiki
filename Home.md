@@ -33,14 +33,31 @@ from XulbuX import rgba, hsla, hexa
 
 # Modules
 
-## Custom Types
+## xx_color
 ### `rgba()`
-This custom type can be used to initialize an RGBA color with an optional alpha channel:
+An RGB/RGBA color: is a tuple of 3 integers, representing the red (`0`-`255`), green (`0`-`255`), and blue (`0`-`255`).<br>
+It also includes an optional 4th param, which is a float, that represents the alpha channel (`0.0`-`1.0`):
 ```python
 rgba(r:int, g:int, b:int, a:float = None)
 ```
-The `rgba` type includes the following methods (*most support chaining*):
-* ...
+Includes methods:
+ - `to_hsla()` to convert to HSL color
+ - `to_hexa()` to convert to HEX color
+ - `has_alpha()` to check if the color has an alpha channel
+ - `lighten(amount)` to create a lighter version of the color
+ - `darken(amount)` to create a darker version of the color
+ - `saturate(amount)` to increase color saturation
+ - `desaturate(amount)` to decrease color saturation
+ - `rotate(degrees)` to rotate the hue by degrees
+ - `invert()` to get the inverse color
+ - `grayscale()` to convert to grayscale
+ - `blend(other, ratio)` to blend with another color
+ - `is_dark()` to check if the color is considered dark
+ - `is_light()` to check if the color is considered light
+ - `is_grayscale()` to check if the color is grayscale
+ - `is_opaque()` to check if the color has no transparency
+ - `with_alpha(alpha)` to create a new color with different alpha
+ - `complementary()` to get the complementary color
 
 
 <br><br>
